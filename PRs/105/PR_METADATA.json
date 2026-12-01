@@ -8,12 +8,12 @@
   "authors_count": 1,
   "stats": {
     "_source_head_sha": "467a9b4b91864bb6d504501041585f68f18322fb",
-    "_collected_at": "2026-11-30T07:39:30Z",
+    "_collected_at": "2026-12-01T01:39:22Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2018-12-12T18:42:32Z",
-    "pr_updated_at": "2026-06-12T22:14:16Z",
+    "pr_updated_at": "2026-11-30T11:07:10Z",
     "review_decision": "REVIEW_REQUIRED",
     "commits": {
       "count": 5,
