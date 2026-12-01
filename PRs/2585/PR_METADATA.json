@@ -1,0 +1,10 @@
+{
+  "_schema_version": 2,
+  "pr_number": "2585",
+  "git_ref": "d1d00709f1a1fe202b8ce14d6e07a1f211a200e0",
+  "last_commit": "d1d00709f1a1fe202b8ce14d6e07a1f211a200e0",
+  "last_updated": "2026-12-01T01:39:20Z",
+  "has_schema_changes": true,
+  "build_status": "success",
+  "authors_count": 1
+}
