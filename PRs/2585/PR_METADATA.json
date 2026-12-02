@@ -9,12 +9,12 @@
   "authors_count": 1,
   "stats": {
     "_source_head_sha": "5da1b642787da1b7068f4fab1fd319d4874ba0b2",
-    "_collected_at": "2026-12-01T01:40:17Z",
+    "_collected_at": "2026-12-02T10:36:24Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2026-12-01T00:17:29Z",
-    "pr_updated_at": "2026-12-01T00:17:30Z",
+    "pr_updated_at": "2026-12-01T10:04:53Z",
     "review_decision": "REVIEW_REQUIRED",
     "commits": {
       "count": 1,
@@ -45,12 +45,18 @@
       "by_author": {}
     },
     "comments": {
-      "issue_count": 0,
+      "issue_count": 1,
       "review_thread_count": 0,
-      "total": 0,
-      "first_at": null,
-      "last_at": null,
-      "by_author": {}
+      "total": 1,
+      "first_at": "2026-12-01T10:04:52Z",
+      "last_at": "2026-12-01T10:04:52Z",
+      "by_author": {
+        "shubhamsinghcol": {
+          "count": 1,
+          "first_at": "2026-12-01T10:04:52Z",
+          "last_at": "2026-12-01T10:04:52Z"
+        }
+      }
     },
     "review_threads": {
       "total": 0,
