@@ -9,12 +9,12 @@
   "authors_count": 7,
   "stats": {
     "_source_head_sha": "09e9d67fa329356e2b7a85e921e04b941774f3ca",
-    "_collected_at": "2026-12-02T10:36:10Z",
+    "_collected_at": "2026-12-03T14:54:35Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2026-01-15T19:25:10Z",
-    "pr_updated_at": "2026-11-04T15:02:43Z",
+    "pr_updated_at": "2026-12-03T11:08:11Z",
     "review_decision": "REVIEW_REQUIRED",
     "commits": {
       "count": 44,
@@ -134,11 +134,11 @@
       }
     },
     "comments": {
-      "issue_count": 34,
+      "issue_count": 35,
       "review_thread_count": 79,
-      "total": 113,
+      "total": 114,
       "first_at": "2026-01-15T19:27:10Z",
-      "last_at": "2026-10-01T16:38:57Z",
+      "last_at": "2026-12-03T11:08:11Z",
       "by_author": {
         "codecov": {
           "count": 1,
@@ -156,9 +156,9 @@
           "last_at": "2026-09-25T21:07:33Z"
         },
         "ree-gupta": {
-          "count": 6,
+          "count": 7,
           "first_at": "2026-02-03T13:20:54Z",
-          "last_at": "2026-04-15T13:00:49Z"
+          "last_at": "2026-12-03T11:08:11Z"
         },
         "robertoostenveld": {
           "count": 1,
