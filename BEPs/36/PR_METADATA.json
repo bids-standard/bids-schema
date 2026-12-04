@@ -1,25 +1,25 @@
 {
   "_schema_version": 2,
   "pr_number": "2123",
-  "git_ref": "a8c14653e311ba7af7e8192d2f1e42dca63e4723",
-  "last_commit": "a8c14653e311ba7af7e8192d2f1e42dca63e4723",
-  "last_updated": "2026-11-13T19:29:02Z",
+  "git_ref": "111ad88509bedf814e9f0159c7a0c077a0799082",
+  "last_commit": "111ad88509bedf814e9f0159c7a0c077a0799082",
+  "last_updated": "2026-12-04T13:19:35Z",
   "has_schema_changes": true,
   "build_status": "success",
   "authors_count": 6,
   "stats": {
-    "_source_head_sha": "57a3a7960d91fb9cd462b8761862f1b824ee234b",
-    "_collected_at": "2026-11-13T19:29:37Z",
+    "_source_head_sha": "443d1de663e0fa4cc088b49a3f8d2e429ce05421",
+    "_collected_at": "2026-12-04T13:20:06Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2025-05-30T14:09:19Z",
-    "pr_updated_at": "2026-11-13T18:14:02Z",
-    "review_decision": "REVIEW_REQUIRED",
+    "pr_updated_at": "2026-12-03T17:12:28Z",
+    "review_decision": "CHANGES_REQUESTED",
     "commits": {
-      "count": 138,
+      "count": 142,
       "first_at": "2025-05-20T15:24:26Z",
-      "last_at": "2026-11-13T14:33:57Z"
+      "last_at": "2026-12-03T17:12:23Z"
     },
     "contributors": {
       "count": 4,
@@ -30,7 +30,7 @@
           "name": "Eric Earl",
           "login": "ericearl",
           "email": "eric.earl@nih.gov",
-          "authored": 70,
+          "authored": 72,
           "committed": 9
         },
         "surchs": {
@@ -58,23 +58,23 @@
     },
     "reviews": {
       "approved": 0,
-      "changes_requested": 0,
-      "commented": 141,
+      "changes_requested": 2,
+      "commented": 155,
       "dismissed": 1,
       "pending": 0,
-      "total": 142,
+      "total": 158,
       "by_author": {
         "effigies": {
           "approved": 0,
-          "commented": 19,
+          "commented": 25,
           "changes_requested": 0,
           "dismissed": 0,
           "pending": 0,
           "first_at": "2025-05-30T14:14:35Z",
-          "last_at": "2026-11-13T01:06:21Z",
+          "last_at": "2026-12-03T16:44:03Z",
           "last_state": "COMMENTED",
           "effective_state": null,
-          "total": 19
+          "total": 25
         },
         "surchs": {
           "approved": 0,
@@ -90,15 +90,15 @@
         },
         "ericearl": {
           "approved": 0,
-          "commented": 73,
+          "commented": 81,
           "changes_requested": 0,
           "dismissed": 0,
           "pending": 0,
           "first_at": "2025-05-30T15:01:22Z",
-          "last_at": "2026-11-05T14:21:54Z",
+          "last_at": "2026-12-03T16:29:22Z",
           "last_state": "COMMENTED",
           "effective_state": null,
-          "total": 73
+          "total": 81
         },
         "Arshitha": {
           "approved": 0,
@@ -127,14 +127,14 @@
         "yarikoptic": {
           "approved": 0,
           "commented": 6,
-          "changes_requested": 0,
+          "changes_requested": 2,
           "dismissed": 1,
           "pending": 0,
           "first_at": "2026-01-09T20:38:56Z",
-          "last_at": "2026-04-02T01:41:14Z",
-          "last_state": "COMMENTED",
-          "effective_state": null,
-          "total": 7
+          "last_at": "2026-11-13T21:15:43Z",
+          "last_state": "CHANGES_REQUESTED",
+          "effective_state": "CHANGES_REQUESTED",
+          "total": 9
         },
         "timdressler": {
           "approved": 0,
@@ -236,10 +236,10 @@
     },
     "comments": {
       "issue_count": 81,
-      "review_thread_count": 184,
-      "total": 265,
+      "review_thread_count": 195,
+      "total": 276,
       "first_at": "2025-05-30T14:12:14Z",
-      "last_at": "2026-11-13T01:06:21Z",
+      "last_at": "2026-11-13T21:13:20Z",
       "by_author": {
         "codecov": {
           "count": 3,
@@ -267,9 +267,9 @@
           "last_at": "2026-04-10T00:00:21Z"
         },
         "yarikoptic": {
-          "count": 7,
+          "count": 11,
           "first_at": "2025-11-25T19:11:26Z",
-          "last_at": "2026-03-27T13:36:57Z"
+          "last_at": "2026-11-13T21:13:20Z"
         },
         "mateuszpawlik": {
           "count": 3,
@@ -324,10 +324,10 @@
       }
     },
     "review_threads": {
-      "total": 118,
-      "unresolved": 43,
-      "unresolved_active": 11,
-      "unresolved_outdated": 32,
+      "total": 122,
+      "unresolved": 36,
+      "unresolved_active": 5,
+      "unresolved_outdated": 31,
       "unresolved_by_author": {
         "surchs": {
           "count": 14,
@@ -350,9 +350,9 @@
           "last_at": "2025-10-16T21:55:51Z"
         },
         "yarikoptic": {
-          "count": 4,
+          "count": 6,
           "first_at": "2026-01-09T20:38:56Z",
-          "last_at": "2026-03-27T13:36:57Z"
+          "last_at": "2026-11-13T21:13:20Z"
         },
         "SamGuay": {
           "count": 1,
@@ -360,9 +360,9 @@
           "last_at": "2026-06-25T18:17:24Z"
         },
         "effigies": {
-          "count": 13,
+          "count": 4,
           "first_at": "2026-08-06T21:02:03Z",
-          "last_at": "2026-11-13T01:06:21Z"
+          "last_at": "2026-11-13T00:13:19Z"
         }
       }
     }
