@@ -12040,7 +12040,7 @@
         },
         "PhenotypeSubjectsMissing": {
           "checks": [
-            "length(intersects(unique(columns.participant_id), dataset.subjects.participant_id))\n== length(unique(columns.participant_id))\n"
+            "length(intersects(unique(columns.participant_id), dataset.participants_tsv.participant_id))\n== length(unique(columns.participant_id))\n"
           ],
           "issue": {
             "code": "PHENOTYPE_SUBJECTS_MISSING",
