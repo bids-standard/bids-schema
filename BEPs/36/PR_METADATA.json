@@ -1,25 +1,25 @@
 {
   "_schema_version": 2,
   "pr_number": "2123",
-  "git_ref": "111ad88509bedf814e9f0159c7a0c077a0799082",
-  "last_commit": "111ad88509bedf814e9f0159c7a0c077a0799082",
-  "last_updated": "2026-12-04T13:19:35Z",
+  "git_ref": "f878ec0c4b514e80344b48a8b787a6c999276ae5",
+  "last_commit": "f878ec0c4b514e80344b48a8b787a6c999276ae5",
+  "last_updated": "2026-12-05T20:14:49Z",
   "has_schema_changes": true,
   "build_status": "success",
   "authors_count": 6,
   "stats": {
-    "_source_head_sha": "443d1de663e0fa4cc088b49a3f8d2e429ce05421",
-    "_collected_at": "2026-12-04T13:20:06Z",
+    "_source_head_sha": "29e686bd6bbd8be453ce95bc9c6f403860a0a5f6",
+    "_collected_at": "2026-12-05T20:15:21Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2025-05-30T14:09:19Z",
-    "pr_updated_at": "2026-12-03T17:12:28Z",
+    "pr_updated_at": "2026-12-05T15:50:29Z",
     "review_decision": "CHANGES_REQUESTED",
     "commits": {
-      "count": 142,
+      "count": 146,
       "first_at": "2025-05-20T15:24:26Z",
-      "last_at": "2026-12-03T17:12:23Z"
+      "last_at": "2026-12-05T15:50:26Z"
     },
     "contributors": {
       "count": 4,
@@ -30,7 +30,7 @@
           "name": "Eric Earl",
           "login": "ericearl",
           "email": "eric.earl@nih.gov",
-          "authored": 72,
+          "authored": 76,
           "committed": 9
         },
         "surchs": {
@@ -59,10 +59,10 @@
     "reviews": {
       "approved": 0,
       "changes_requested": 2,
-      "commented": 155,
+      "commented": 159,
       "dismissed": 1,
       "pending": 0,
-      "total": 158,
+      "total": 162,
       "by_author": {
         "effigies": {
           "approved": 0,
@@ -90,15 +90,15 @@
         },
         "ericearl": {
           "approved": 0,
-          "commented": 81,
+          "commented": 85,
           "changes_requested": 0,
           "dismissed": 0,
           "pending": 0,
           "first_at": "2025-05-30T15:01:22Z",
-          "last_at": "2026-12-03T16:29:22Z",
+          "last_at": "2026-12-05T15:46:06Z",
           "last_state": "COMMENTED",
           "effective_state": null,
-          "total": 81
+          "total": 85
         },
         "Arshitha": {
           "approved": 0,
@@ -236,8 +236,8 @@
     },
     "comments": {
       "issue_count": 81,
-      "review_thread_count": 195,
-      "total": 276,
+      "review_thread_count": 197,
+      "total": 278,
       "first_at": "2025-05-30T14:12:14Z",
       "last_at": "2026-11-13T21:13:20Z",
       "by_author": {
@@ -325,9 +325,9 @@
     },
     "review_threads": {
       "total": 122,
-      "unresolved": 36,
-      "unresolved_active": 5,
-      "unresolved_outdated": 31,
+      "unresolved": 35,
+      "unresolved_active": 1,
+      "unresolved_outdated": 34,
       "unresolved_by_author": {
         "surchs": {
           "count": 14,
@@ -350,7 +350,7 @@
           "last_at": "2025-10-16T21:55:51Z"
         },
         "yarikoptic": {
-          "count": 6,
+          "count": 5,
           "first_at": "2026-01-09T20:38:56Z",
           "last_at": "2026-11-13T21:13:20Z"
         },
