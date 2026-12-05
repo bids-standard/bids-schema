@@ -14,5 +14,12 @@
     "path": "data/beps/beps.yml",
     "walked_at": "2026-12-05T20:15:48Z",
     "walked_ref": "21130f21f2d54bef8fc614540255cb1126cde8ef"
+  },
+  "doc_activity": {
+    "last_modified": "2026-05-13T12:31:07.977Z",
+    "version": "6613",
+    "edits_since_last_check": null,
+    "checked_at": "2026-12-05T20:15:50Z",
+    "_error": null
   }
 }
