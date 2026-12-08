@@ -12,8 +12,8 @@
   "_registration_source": {
     "repo": "bids-standard/bids-website",
     "path": "data/beps/beps.yml",
-    "walked_at": "2026-12-05T20:15:48Z",
-    "walked_ref": "21130f21f2d54bef8fc614540255cb1126cde8ef"
+    "walked_at": "2026-12-08T01:45:43Z",
+    "walked_ref": "3ef049309a22773bcb21760c9fb2254a07f2a2bb"
   },
   "doc_activity": {
     "last_modified": "2026-11-27T14:20:26.446Z",
