@@ -9,13 +9,13 @@
   "authors_count": 8,
   "stats": {
     "_source_head_sha": "c1a5ff670e96e073dc78fc85526dc67ab6b0617c",
-    "_collected_at": "2026-12-07T07:34:47Z",
+    "_collected_at": "2026-12-08T01:45:25Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2026-01-15T19:25:10Z",
-    "pr_updated_at": "2026-12-03T18:55:17Z",
-    "review_decision": "REVIEW_REQUIRED",
+    "pr_updated_at": "2026-12-07T23:16:47Z",
+    "review_decision": "APPROVED",
     "commits": {
       "count": 45,
       "first_at": "2026-01-15T19:07:37Z",
@@ -64,12 +64,12 @@
       }
     },
     "reviews": {
-      "approved": 1,
+      "approved": 2,
       "changes_requested": 0,
-      "commented": 40,
+      "commented": 41,
       "dismissed": 0,
       "pending": 0,
-      "total": 41,
+      "total": 43,
       "by_author": {
         "effigies": {
           "approved": 1,
@@ -96,16 +96,16 @@
           "total": 26
         },
         "yarikoptic": {
-          "approved": 0,
+          "approved": 1,
           "commented": 3,
           "changes_requested": 0,
           "dismissed": 0,
           "pending": 0,
           "first_at": "2026-07-09T14:25:19Z",
-          "last_at": "2026-07-28T19:33:30Z",
-          "last_state": "COMMENTED",
-          "effective_state": null,
-          "total": 3
+          "last_at": "2026-12-07T19:42:23Z",
+          "last_state": "APPROVED",
+          "effective_state": "APPROVED",
+          "total": 4
         },
         "lzehl": {
           "approved": 0,
@@ -130,15 +130,27 @@
           "last_state": "COMMENTED",
           "effective_state": null,
           "total": 3
+        },
+        "dorahermes": {
+          "approved": 0,
+          "commented": 1,
+          "changes_requested": 0,
+          "dismissed": 0,
+          "pending": 0,
+          "first_at": "2026-12-07T23:16:46Z",
+          "last_at": "2026-12-07T23:16:46Z",
+          "last_state": "COMMENTED",
+          "effective_state": null,
+          "total": 1
         }
       }
     },
     "comments": {
       "issue_count": 36,
-      "review_thread_count": 80,
-      "total": 116,
+      "review_thread_count": 84,
+      "total": 120,
       "first_at": "2026-01-15T19:27:10Z",
-      "last_at": "2026-12-03T18:55:05Z",
+      "last_at": "2026-12-07T23:10:41Z",
       "by_author": {
         "codecov": {
           "count": 1,
@@ -189,19 +201,29 @@
           "count": 1,
           "first_at": "2026-09-16T06:38:25Z",
           "last_at": "2026-09-16T06:38:25Z"
+        },
+        "dorahermes": {
+          "count": 3,
+          "first_at": "2026-12-07T22:51:35Z",
+          "last_at": "2026-12-07T23:10:41Z"
         }
       }
     },
     "review_threads": {
-      "total": 43,
-      "unresolved": 1,
-      "unresolved_active": 1,
+      "total": 46,
+      "unresolved": 4,
+      "unresolved_active": 4,
       "unresolved_outdated": 0,
       "unresolved_by_author": {
         "effigies": {
           "count": 1,
           "first_at": "2026-09-25T01:34:56Z",
           "last_at": "2026-09-25T01:34:56Z"
+        },
+        "dorahermes": {
+          "count": 3,
+          "first_at": "2026-12-07T22:51:35Z",
+          "last_at": "2026-12-07T23:10:41Z"
         }
       }
     }
