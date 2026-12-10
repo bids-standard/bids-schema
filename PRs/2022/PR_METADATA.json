@@ -9,12 +9,12 @@
   "authors_count": 1,
   "stats": {
     "_source_head_sha": "147b46d771cd2b35b31a72b1f1bd1d7dc2d5a88a",
-    "_collected_at": "2026-12-09T10:50:56Z",
+    "_collected_at": "2026-12-10T02:46:28Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2024-12-22T02:29:37Z",
-    "pr_updated_at": "2026-12-05T19:35:08Z",
+    "pr_updated_at": "2026-12-09T15:09:14Z",
     "review_decision": "CHANGES_REQUESTED",
     "commits": {
       "count": 1,
@@ -166,11 +166,11 @@
       }
     },
     "comments": {
-      "issue_count": 24,
+      "issue_count": 25,
       "review_thread_count": 84,
-      "total": 108,
+      "total": 109,
       "first_at": "2024-12-31T17:40:19Z",
-      "last_at": "2026-11-13T21:53:00Z",
+      "last_at": "2026-12-09T15:09:14Z",
       "by_author": {
         "Remi-Gau": {
           "count": 5,
@@ -206,6 +206,11 @@
           "count": 3,
           "first_at": "2026-10-01T20:18:14Z",
           "last_at": "2026-10-20T16:33:28Z"
+        },
+        "cbueth": {
+          "count": 1,
+          "first_at": "2026-12-09T15:09:14Z",
+          "last_at": "2026-12-09T15:09:14Z"
         },
         "effigies": {
           "count": 11,
