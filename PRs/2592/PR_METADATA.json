@@ -6,5 +6,58 @@
   "last_updated": "2026-12-11T05:40:23Z",
   "has_schema_changes": true,
   "build_status": "success",
-  "authors_count": 1
+  "authors_count": 1,
+  "stats": {
+    "_source_head_sha": "cd7b5fce1d7af7627dde255559dafe292ddd87c5",
+    "_collected_at": "2026-12-11T05:41:12Z",
+    "_complete": true,
+    "_error": null,
+    "pr_state": "OPEN",
+    "pr_created_at": "2026-12-11T00:20:11Z",
+    "pr_updated_at": "2026-12-11T00:22:04Z",
+    "review_decision": "REVIEW_REQUIRED",
+    "commits": {
+      "count": 2,
+      "first_at": "2026-11-26T20:42:36Z",
+      "last_at": "2026-12-11T00:22:02Z"
+    },
+    "contributors": {
+      "count": 1,
+      "authors": 1,
+      "committers": 0,
+      "by_identity": {
+        "fabriciocravo": {
+          "name": "Fabricio Cravo",
+          "login": "fabriciocravo",
+          "email": "54989031+fabriciocravo@users.noreply.github.com",
+          "authored": 2,
+          "committed": 0
+        }
+      }
+    },
+    "reviews": {
+      "approved": 0,
+      "changes_requested": 0,
+      "commented": 0,
+      "dismissed": 0,
+      "pending": 0,
+      "total": 0,
+      "by_author": {}
+    },
+    "comments": {
+      "issue_count": 0,
+      "review_thread_count": 0,
+      "total": 0,
+      "first_at": null,
+      "last_at": null,
+      "by_author": {}
+    },
+    "review_threads": {
+      "total": 0,
+      "unresolved": 0,
+      "unresolved_active": 0,
+      "unresolved_outdated": 0,
+      "unresolved_by_author": {}
+    }
+  }
 }
