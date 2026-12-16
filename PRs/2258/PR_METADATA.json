@@ -9,12 +9,12 @@
   "authors_count": 3,
   "stats": {
     "_source_head_sha": "7e62a17b1c2532a2e12cc98cf5dbc1f3961c626d",
-    "_collected_at": "2026-12-16T05:49:27Z",
+    "_collected_at": "2026-12-16T20:57:49Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2025-11-13T18:38:15Z",
-    "pr_updated_at": "2026-11-05T11:52:31Z",
+    "pr_updated_at": "2026-12-16T16:39:18Z",
     "review_decision": "REVIEW_REQUIRED",
     "commits": {
       "count": 6,
@@ -50,12 +50,12 @@
       }
     },
     "reviews": {
-      "approved": 0,
+      "approved": 1,
       "changes_requested": 0,
       "commented": 3,
       "dismissed": 0,
       "pending": 0,
-      "total": 3,
+      "total": 4,
       "by_author": {
         "tsalo": {
           "approved": 0,
@@ -91,6 +91,18 @@
           "last_at": "2026-10-01T20:24:03Z",
           "last_state": "COMMENTED",
           "effective_state": null,
+          "total": 1
+        },
+        "francopestilli": {
+          "approved": 1,
+          "commented": 0,
+          "changes_requested": 0,
+          "dismissed": 0,
+          "pending": 0,
+          "first_at": "2026-12-16T16:39:18Z",
+          "last_at": "2026-12-16T16:39:18Z",
+          "last_state": "APPROVED",
+          "effective_state": "APPROVED",
           "total": 1
         }
       }
