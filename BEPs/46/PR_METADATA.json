@@ -1,36 +1,36 @@
 {
   "_schema_version": 2,
   "pr_number": "2333",
-  "git_ref": "c86c0f034f02fa6f01716d44881399a7183d04bb",
-  "last_commit": "c86c0f034f02fa6f01716d44881399a7183d04bb",
-  "last_updated": "2026-11-09T21:57:22Z",
+  "git_ref": "c5f63ff1ed99e8467a2efb6e2466017b38ac3a22",
+  "last_commit": "c5f63ff1ed99e8467a2efb6e2466017b38ac3a22",
+  "last_updated": "2026-12-17T05:29:07Z",
   "has_schema_changes": true,
   "build_status": "success",
-  "authors_count": 2,
+  "authors_count": 4,
   "stats": {
-    "_source_head_sha": "8b49ca80dba541ac9f677710155a5445516d2cbd",
-    "_collected_at": "2026-11-09T21:58:34Z",
+    "_source_head_sha": "c1983c189927fd277ec5f9fdb894d86373a69271",
+    "_collected_at": "2026-12-17T05:29:40Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2026-01-31T21:05:19Z",
-    "pr_updated_at": "2026-11-05T23:33:42Z",
+    "pr_updated_at": "2026-12-17T03:04:42Z",
     "review_decision": "REVIEW_REQUIRED",
     "commits": {
-      "count": 17,
+      "count": 21,
       "first_at": "2026-01-31T21:01:19Z",
-      "last_at": "2026-07-05T19:33:04Z"
+      "last_at": "2026-12-17T03:04:39Z"
     },
     "contributors": {
-      "count": 2,
-      "authors": 2,
-      "committers": 2,
+      "count": 3,
+      "authors": 3,
+      "committers": 3,
       "by_identity": {
         "arokem": {
           "name": "Ariel Rokem",
           "login": "arokem",
           "email": "arokem@gmail.com",
-          "authored": 11,
+          "authored": 12,
           "committed": 15
         },
         "jhlegarreta": {
@@ -39,16 +39,23 @@
           "email": "jon.haitz.legarreta@gmail.com",
           "authored": 6,
           "committed": 2
+        },
+        "francopestilli": {
+          "name": "Franco Pestilli",
+          "login": "francopestilli",
+          "email": "pestilli@utexas.edu",
+          "authored": 3,
+          "committed": 3
         }
       }
     },
     "reviews": {
       "approved": 2,
       "changes_requested": 0,
-      "commented": 29,
+      "commented": 37,
       "dismissed": 0,
       "pending": 0,
-      "total": 31,
+      "total": 39,
       "by_author": {
         "kabilar": {
           "approved": 0,
@@ -76,15 +83,15 @@
         },
         "francopestilli": {
           "approved": 2,
-          "commented": 2,
+          "commented": 10,
           "changes_requested": 0,
           "dismissed": 0,
           "pending": 0,
           "first_at": "2026-06-04T10:57:20Z",
-          "last_at": "2026-07-10T18:56:52Z",
+          "last_at": "2026-12-16T16:36:58Z",
           "last_state": "COMMENTED",
           "effective_state": "APPROVED",
-          "total": 4
+          "total": 12
         },
         "jhlegarreta": {
           "approved": 0,
@@ -113,11 +120,11 @@
       }
     },
     "comments": {
-      "issue_count": 17,
-      "review_thread_count": 29,
-      "total": 46,
+      "issue_count": 32,
+      "review_thread_count": 37,
+      "total": 69,
       "first_at": "2026-01-31T21:10:00Z",
-      "last_at": "2026-09-30T00:54:44Z",
+      "last_at": "2026-12-17T02:23:00Z",
       "by_author": {
         "codecov": {
           "count": 1,
@@ -130,9 +137,9 @@
           "last_at": "2026-04-01T18:48:09Z"
         },
         "arokem": {
-          "count": 13,
+          "count": 16,
           "first_at": "2026-02-04T00:57:19Z",
-          "last_at": "2026-09-30T00:54:44Z"
+          "last_at": "2026-12-16T22:50:03Z"
         },
         "ayendiki": {
           "count": 4,
@@ -145,29 +152,23 @@
           "last_at": "2026-03-12T20:17:47Z"
         },
         "francopestilli": {
-          "count": 3,
+          "count": 13,
           "first_at": "2026-02-06T21:05:30Z",
-          "last_at": "2026-06-04T10:59:59Z"
+          "last_at": "2026-12-17T02:23:00Z"
+        },
+        "PeerHerholz": {
+          "count": 2,
+          "first_at": "2026-12-16T17:01:35Z",
+          "last_at": "2026-12-16T17:28:41Z"
         }
       }
     },
     "review_threads": {
       "total": 13,
-      "unresolved": 8,
-      "unresolved_active": 5,
-      "unresolved_outdated": 3,
-      "unresolved_by_author": {
-        "kabilar": {
-          "count": 2,
-          "first_at": "2026-04-01T17:57:52Z",
-          "last_at": "2026-04-01T18:48:09Z"
-        },
-        "arokem": {
-          "count": 6,
-          "first_at": "2026-06-24T03:59:23Z",
-          "last_at": "2026-09-30T00:54:44Z"
-        }
-      }
+      "unresolved": 0,
+      "unresolved_active": 0,
+      "unresolved_outdated": 0,
+      "unresolved_by_author": {}
     }
   }
 }

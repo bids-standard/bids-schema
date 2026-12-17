@@ -2580,6 +2580,24 @@
         "name": "proc",
         "type": "string"
       },
+      "propagation": {
+        "description": "The `prop-<label>` entity identifies the tractography algorithm\nused to reconstruct white matter fiber streamlines,\nnamed after its propagation rule.\nThe label uses a controlled vocabulary of tracking method abbreviations.\n",
+        "display_name": "Streamline Propagation Method",
+        "enum": [
+          "act",
+          "eudx",
+          "fact",
+          "ifod",
+          "sdstream",
+          "tensor",
+          "pft",
+          "ptt",
+          "set"
+        ],
+        "format": "label",
+        "name": "prop",
+        "type": "string"
+      },
       "reconstruction": {
         "description": "The `rec-<label>` entity can be used to distinguish different reconstruction algorithms\n(for example, `MoCo` for the ones using motion correction).\n",
         "display_name": "Reconstruction",
@@ -2685,24 +2703,6 @@
         "name": "trc",
         "type": "string"
       },
-      "track": {
-        "description": "The `track-<label>` entity identifies the tractography method\nemployed to reconstruct white matter fiber streamlines.\n",
-        "display_name": "Tractography Method",
-        "enum": [
-          "act",
-          "eudx",
-          "fact",
-          "ifod",
-          "sdstream",
-          "tensor",
-          "pft",
-          "ptt",
-          "set"
-        ],
-        "format": "label",
-        "name": "track",
-        "type": "string"
-      },
       "tracksys": {
         "description": "The `tracksys-<label>` entity can be used as a key-value pair\nto label *_motion.tsv and *_motion.json files.\nIt can also be used to label *_channel.tsv or *_events.tsv files\nwhen they belong to a specific tracking system.\n\nThis entity corresponds to the `\"TrackingSystemName\"` metadata field in a *_motion.json file.\n`tracksys-<label>` entity is a concise string whereas `\"TrackingSystemName\"`\nmay be longer and more human readable.\n",
         "display_name": "Tracking System",
@@ -2711,7 +2711,7 @@
         "type": "string"
       },
       "tract": {
-        "description": "The `tract-<label>` entity identifies the white matter fiber\nanatomical/structural entity that is imaged through a\ntractogram (for example, `tract-wholebrain` would correspond to a\nwhole-brain tractogram, whereas `tract-ArcuateFasciculus` would\ncorrespond to a tractogram of the arcuate fasciculus).\n",
+        "description": "The `tract-<label>` entity identifies the white matter fiber\nanatomical/structural entity that is imaged through a\ntractogram (for example, `tract-wholebrain` would correspond to a\nwhole-brain tractogram, whereas `tract-ArcuateFasciculus` would\ncorrespond to a tractogram of the arcuate fasciculus).\nThe label is not restricted to a controlled vocabulary;\nthe atlas or segmentation method that defines it is given\nby the `TractDefinition` metadata field.\n",
         "display_name": "Anatomical Tract",
         "format": "label",
         "name": "tract",
@@ -3614,6 +3614,20 @@
         ],
         "type": "string"
       },
+      "_PropagationMethod": {
+        "enum": [
+          "act",
+          "eudx",
+          "fact",
+          "ifod",
+          "sdstream",
+          "tensor",
+          "pft",
+          "ptt",
+          "set"
+        ],
+        "type": "string"
+      },
       "_StandardTemplateCoordSys": {
         "enum": [
           "ICBM452AirSpace",
@@ -3657,20 +3671,6 @@
           "UNCInfant0V23",
           "UNCInfant1V23",
           "UNCInfant2V23"
-        ],
-        "type": "string"
-      },
-      "_TrackMethod": {
-        "enum": [
-          "act",
-          "eudx",
-          "fact",
-          "ifod",
-          "sdstream",
-          "tensor",
-          "pft",
-          "ptt",
-          "set"
         ],
         "type": "string"
       },
@@ -9002,36 +9002,6 @@
         ],
         "type": "object"
       },
-      "StreamlineAcceptanceCriteria": {
-        "description": "The specification of criteria applied to decide whether a streamline\nthat was successfully propagated was acceptable to be retained in the\noutput tractogram. The contents of this dictionary are described in the\n[diffusion derivatives](SPEC_ROOT/derivatives/diffusion-derivatives.md)\ndocumentation.\n",
-        "display_name": "Streamline Acceptance Criteria",
-        "name": "StreamlineAcceptanceCriteria",
-        "type": "object"
-      },
-      "StreamlinePropagation": {
-        "description": "The specification of how streamlines were propagated from seed points.\nThe contents of this dictionary are described in the\n[diffusion derivatives](SPEC_ROOT/derivatives/diffusion-derivatives.md)\ndocumentation.\n",
-        "display_name": "Streamline Propagation",
-        "name": "StreamlinePropagation",
-        "type": "object"
-      },
-      "StreamlineReconstructionDensity": {
-        "description": "The specification of criteria that determined when tractogram generation\nceased based on the number of seeds, generated streamlines, or accepted\nstreamlines. The contents of this dictionary are described in the\n[diffusion derivatives](SPEC_ROOT/derivatives/diffusion-derivatives.md)\ndocumentation.\n",
-        "display_name": "Streamline Reconstruction Density",
-        "name": "StreamlineReconstructionDensity",
-        "type": "object"
-      },
-      "StreamlineSeeding": {
-        "description": "The specification of how streamline seed points were determined.\nThe contents of this dictionary are described in the\n[diffusion derivatives](SPEC_ROOT/derivatives/diffusion-derivatives.md)\ndocumentation.\n",
-        "display_name": "Streamline Seeding",
-        "name": "StreamlineSeeding",
-        "type": "object"
-      },
-      "StreamlineTermination": {
-        "description": "The specification of criteria that caused ongoing streamline propagation\nto cease. The contents of this dictionary are described in the\n[diffusion derivatives](SPEC_ROOT/derivatives/diffusion-derivatives.md)\ndocumentation.\n",
-        "display_name": "Streamline Termination",
-        "name": "StreamlineTermination",
-        "type": "object"
-      },
       "SubjectArtefactDescription": {
         "description": "Freeform description of the observed subject artifact and its possible cause\n(for example, `\"Vagus Nerve Stimulator\"`, `\"non-removable implant\"`).\nIf this field is set to `\"n/a\"`, it will be interpreted as absence of major\nsource of artifacts except cardiac and blinks.\n",
         "display_name": "Subject Artifact Description",
@@ -9148,33 +9118,6 @@
         "name": "TracerSNOMED",
         "type": "string"
       },
-      "Track": {
-        "description": "A description of the algorithm used to perform tractography.\n",
-        "display_name": "Tracking Method",
-        "name": "Track",
-        "properties": {
-          "Description": {
-            "description": "Free-form natural language description.\n",
-            "display_name": "Description",
-            "name": "Description",
-            "type": "string"
-          },
-          "Name": {
-            "description": "Name of the dataset.\n",
-            "display_name": "Name",
-            "name": "Name",
-            "type": "string"
-          },
-          "URL": {
-            "description": "A Uniform Resource Locator (URL) is a structured reference to an object that\nincludes a resource transfer scheme and a location.\n(see [URI](SPEC_ROOT/common-principles.md#uniform-resource-indicator))\n",
-            "display_name": "URL",
-            "format": "uri",
-            "name": "URL",
-            "type": "string"
-          }
-        },
-        "type": "object"
-      },
       "TrackedPointsCount": {
         "description": "Number of different tracked points tracked in a motion tracking system.\n",
         "display_name": "Tracked Points Count",
@@ -9186,6 +9129,12 @@
         "description": "A human-readable name of the tracking system to complement `\"tracksys\"` label\nof the corresponding *_motion.tsv filename.\n",
         "display_name": "Tracking System Name",
         "name": "TrackingSystemName",
+        "type": "string"
+      },
+      "TractDefinition": {
+        "description": "The atlas, template or segmentation method that defines the anatomical structure\nnamed by the `tract` entity label, given as a name, URL, DOI or BIDS URI\n(for example, `\"HCP-1065 Young Adult Fiber Templates\"`\nor `\"https://brain.labsolver.org/hcp_template.html\"`).\n",
+        "display_name": "Tract Definition",
+        "name": "TractDefinition",
         "type": "string"
       },
       "TriggerChannelCount": {
@@ -12461,7 +12410,7 @@
       "hemisphere",
       "space",
       "tract",
-      "track",
+      "propagation",
       "split",
       "recording",
       "chunk",
