@@ -6,20 +6,5 @@
   "pull_request": "https://github.com/bids-standard/bids-specification/pull/2333",
   "google_doc": "https://docs.google.com/document/d/1ubDQ2RhgjnfGqoeukzEkPV9YEHhfYMERrj7-3b0c2HI/edit",
   "status": "review",
-  "authors_count": 2,
-  "bep_registered": "2025-06-03T09:32:19Z",
-  "googledoc_registered": "2025-06-03T09:32:19Z",
-  "_registration_source": {
-    "repo": "bids-standard/bids-website",
-    "path": "data/beps/beps.yml",
-    "walked_at": "2026-12-15T09:56:55Z",
-    "walked_ref": "7b27e3f9ac9d60b9e1eb3ed44ee8eda5d45d66ae"
-  },
-  "doc_activity": {
-    "last_modified": "2026-07-16T18:36:22.001Z",
-    "version": "4575",
-    "edits_since_last_check": 4,
-    "checked_at": "2026-12-16T20:58:11Z",
-    "_error": null
-  }
+  "authors_count": 4
 }
