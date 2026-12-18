@@ -9,12 +9,12 @@
   "authors_count": 6,
   "stats": {
     "_source_head_sha": "29e686bd6bbd8be453ce95bc9c6f403860a0a5f6",
-    "_collected_at": "2026-12-18T04:54:41Z",
+    "_collected_at": "2026-12-18T17:36:47Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2025-05-30T14:09:19Z",
-    "pr_updated_at": "2026-12-05T15:50:29Z",
+    "pr_updated_at": "2026-12-18T15:31:14Z",
     "review_decision": "CHANGES_REQUESTED",
     "commits": {
       "count": 146,
@@ -59,10 +59,10 @@
     "reviews": {
       "approved": 0,
       "changes_requested": 2,
-      "commented": 159,
+      "commented": 161,
       "dismissed": 1,
       "pending": 0,
-      "total": 162,
+      "total": 164,
       "by_author": {
         "effigies": {
           "approved": 0,
@@ -90,15 +90,15 @@
         },
         "ericearl": {
           "approved": 0,
-          "commented": 85,
+          "commented": 87,
           "changes_requested": 0,
           "dismissed": 0,
           "pending": 0,
           "first_at": "2025-05-30T15:01:22Z",
-          "last_at": "2026-12-05T15:46:06Z",
+          "last_at": "2026-12-18T15:31:14Z",
           "last_state": "COMMENTED",
           "effective_state": null,
-          "total": 85
+          "total": 87
         },
         "Arshitha": {
           "approved": 0,
@@ -236,10 +236,10 @@
     },
     "comments": {
       "issue_count": 81,
-      "review_thread_count": 197,
-      "total": 278,
+      "review_thread_count": 198,
+      "total": 279,
       "first_at": "2025-05-30T14:12:14Z",
-      "last_at": "2026-11-13T21:13:20Z",
+      "last_at": "2026-12-18T15:31:14Z",
       "by_author": {
         "codecov": {
           "count": 3,
@@ -252,9 +252,9 @@
           "last_at": "2026-07-08T19:20:45Z"
         },
         "ericearl": {
-          "count": 54,
+          "count": 55,
           "first_at": "2025-05-30T15:01:22Z",
-          "last_at": "2026-09-03T12:07:14Z"
+          "last_at": "2026-12-18T15:31:14Z"
         },
         "effigies": {
           "count": 26,
@@ -324,9 +324,9 @@
       }
     },
     "review_threads": {
-      "total": 122,
-      "unresolved": 35,
-      "unresolved_active": 1,
+      "total": 123,
+      "unresolved": 36,
+      "unresolved_active": 2,
       "unresolved_outdated": 34,
       "unresolved_by_author": {
         "surchs": {
@@ -335,9 +335,9 @@
           "last_at": "2025-09-25T02:24:18Z"
         },
         "ericearl": {
-          "count": 1,
+          "count": 2,
           "first_at": "2025-05-30T19:51:48Z",
-          "last_at": "2025-05-30T19:51:48Z"
+          "last_at": "2026-12-18T15:31:14Z"
         },
         "Arshitha": {
           "count": 2,
