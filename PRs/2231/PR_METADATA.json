@@ -9,12 +9,12 @@
   "authors_count": 7,
   "stats": {
     "_source_head_sha": "61fdc199c7e806ce903082f9ea969563c4048317",
-    "_collected_at": "2026-12-22T06:20:04Z",
+    "_collected_at": "2026-12-22T19:02:45Z",
     "_complete": true,
     "_error": null,
     "pr_state": "OPEN",
     "pr_created_at": "2025-10-25T16:42:26Z",
-    "pr_updated_at": "2026-12-22T01:38:19Z",
+    "pr_updated_at": "2026-12-22T15:26:01Z",
     "review_decision": "APPROVED",
     "commits": {
       "count": 86,
@@ -177,11 +177,11 @@
       }
     },
     "comments": {
-      "issue_count": 46,
+      "issue_count": 48,
       "review_thread_count": 64,
-      "total": 110,
+      "total": 112,
       "first_at": "2025-10-25T17:55:19Z",
-      "last_at": "2026-12-22T01:37:53Z",
+      "last_at": "2026-12-22T15:24:51Z",
       "by_author": {
         "codecov": {
           "count": 1,
@@ -199,9 +199,9 @@
           "last_at": "2026-12-22T01:37:53Z"
         },
         "yarikoptic": {
-          "count": 12,
+          "count": 13,
           "first_at": "2025-10-25T21:42:58Z",
-          "last_at": "2026-09-03T19:52:21Z"
+          "last_at": "2026-12-22T15:24:51Z"
         },
         "neuromechanist": {
           "count": 2,
@@ -239,9 +239,9 @@
           "last_at": "2026-09-29T16:37:53Z"
         },
         "H4lBarAd11": {
-          "count": 1,
+          "count": 2,
           "first_at": "2026-12-20T10:39:56Z",
-          "last_at": "2026-12-20T10:39:56Z"
+          "last_at": "2026-12-22T08:23:31Z"
         },
         "effigies": {
           "count": 4,
