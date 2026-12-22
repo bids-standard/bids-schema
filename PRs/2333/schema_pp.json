@@ -15784,6 +15784,38 @@
               "descriptions"
             ]
           }
+        },
+        "tractography": {
+          "dwi_tractogram": {
+            "datatypes": [
+              "dwi"
+            ],
+            "entities": {
+              "acquisition": "optional",
+              "chunk": "optional",
+              "description": "optional",
+              "direction": "optional",
+              "hemisphere": "optional",
+              "part": "optional",
+              "propagation": "optional",
+              "reconstruction": "optional",
+              "run": "optional",
+              "session": "optional",
+              "space": "optional",
+              "subject": "optional",
+              "tract": "optional"
+            },
+            "extensions": [
+              ".trx",
+              ".json"
+            ],
+            "selectors": [
+              "dataset.dataset_description.DatasetType == 'derivative'"
+            ],
+            "suffixes": [
+              "tractogram"
+            ]
+          }
         }
       },
       "raw": {
@@ -18612,6 +18644,31 @@
               "dataset.dataset_description.DatasetType == \"derivative\"",
               "\"space\" in entities",
               "!intersects(schema.objects.enums._StandardTemplateCoordSys.enum, [entities.space])"
+            ]
+          }
+        },
+        "tractography": {
+          "TractogramFields": {
+            "fields": {
+              "Name": "optional",
+              "URL": "optional"
+            },
+            "selectors": [
+              "dataset.dataset_description.DatasetType == \"derivative\"",
+              "suffix == \"tractogram\""
+            ]
+          },
+          "TractogramTractEntity": {
+            "fields": {
+              "TractDefinition": {
+                "level": "recommended",
+                "level_addendum": "if the `tract` entity is present and its label refers to a specific anatomical structure"
+              }
+            },
+            "selectors": [
+              "dataset.dataset_description.DatasetType == \"derivative\"",
+              "suffix == \"tractogram\"",
+              "\"tract\" in entities"
             ]
           }
         }
