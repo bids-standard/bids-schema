@@ -6,5 +6,227 @@
   "last_updated": "2026-12-24T05:43:01Z",
   "has_schema_changes": true,
   "build_status": "success",
-  "authors_count": 9
+  "authors_count": 9,
+  "stats": {
+    "_source_head_sha": "98c99efda31e178cb757a1c9235d4d771688fb21",
+    "_collected_at": "2026-12-24T05:43:39Z",
+    "_complete": true,
+    "_error": null,
+    "pr_state": "OPEN",
+    "pr_created_at": "2026-01-15T19:25:10Z",
+    "pr_updated_at": "2026-12-24T05:34:02Z",
+    "review_decision": "APPROVED",
+    "commits": {
+      "count": 49,
+      "first_at": "2026-01-15T19:07:37Z",
+      "last_at": "2026-12-24T00:24:19Z"
+    },
+    "contributors": {
+      "count": 5,
+      "authors": 5,
+      "committers": 3,
+      "by_identity": {
+        "codycbakerphd": {
+          "name": "Cody Baker",
+          "login": "CodyCBakerPhD",
+          "email": "51133164+codycbakerphd@users.noreply.github.com",
+          "authored": 9,
+          "committed": 0
+        },
+        "ree-gupta": {
+          "name": "Reema Gupta",
+          "login": "ree-gupta",
+          "email": "59512969+ree-gupta@users.noreply.github.com",
+          "authored": 5,
+          "committed": 1
+        },
+        "bendichter": {
+          "name": "Ben Dichter",
+          "login": "bendichter",
+          "email": "ben.dichter@gmail.com",
+          "authored": 29,
+          "committed": 2
+        },
+        "effigies": {
+          "name": "Christopher J. Markiewicz",
+          "login": "effigies",
+          "email": "markiewicz@stanford.edu",
+          "authored": 3,
+          "committed": 2
+        },
+        "yarikoptic": {
+          "name": "Yaroslav Halchenko",
+          "login": "yarikoptic",
+          "email": "debian@onerussian.com",
+          "authored": 2,
+          "committed": 0
+        }
+      }
+    },
+    "reviews": {
+      "approved": 3,
+      "changes_requested": 1,
+      "commented": 46,
+      "dismissed": 0,
+      "pending": 0,
+      "total": 50,
+      "by_author": {
+        "effigies": {
+          "approved": 1,
+          "commented": 3,
+          "changes_requested": 0,
+          "dismissed": 0,
+          "pending": 0,
+          "first_at": "2026-07-07T21:16:22Z",
+          "last_at": "2026-12-03T16:12:22Z",
+          "last_state": "APPROVED",
+          "effective_state": "APPROVED",
+          "total": 4
+        },
+        "bendichter": {
+          "approved": 0,
+          "commented": 27,
+          "changes_requested": 0,
+          "dismissed": 0,
+          "pending": 0,
+          "first_at": "2026-07-07T23:25:15Z",
+          "last_at": "2026-12-24T00:21:32Z",
+          "last_state": "COMMENTED",
+          "effective_state": null,
+          "total": 27
+        },
+        "yarikoptic": {
+          "approved": 1,
+          "commented": 3,
+          "changes_requested": 0,
+          "dismissed": 0,
+          "pending": 0,
+          "first_at": "2026-07-09T14:25:19Z",
+          "last_at": "2026-12-07T19:42:23Z",
+          "last_state": "APPROVED",
+          "effective_state": "APPROVED",
+          "total": 4
+        },
+        "lzehl": {
+          "approved": 0,
+          "commented": 5,
+          "changes_requested": 0,
+          "dismissed": 0,
+          "pending": 0,
+          "first_at": "2026-07-29T09:29:51Z",
+          "last_at": "2026-07-29T14:01:36Z",
+          "last_state": "COMMENTED",
+          "effective_state": null,
+          "total": 5
+        },
+        "SylvainTakerkart": {
+          "approved": 0,
+          "commented": 3,
+          "changes_requested": 0,
+          "dismissed": 0,
+          "pending": 0,
+          "first_at": "2026-07-30T07:30:02Z",
+          "last_at": "2026-07-30T07:39:51Z",
+          "last_state": "COMMENTED",
+          "effective_state": null,
+          "total": 3
+        },
+        "dorahermes": {
+          "approved": 0,
+          "commented": 1,
+          "changes_requested": 0,
+          "dismissed": 0,
+          "pending": 0,
+          "first_at": "2026-12-07T23:16:46Z",
+          "last_at": "2026-12-07T23:16:46Z",
+          "last_state": "COMMENTED",
+          "effective_state": null,
+          "total": 1
+        },
+        "ree-gupta": {
+          "approved": 1,
+          "commented": 4,
+          "changes_requested": 1,
+          "dismissed": 0,
+          "pending": 0,
+          "first_at": "2026-12-08T09:16:04Z",
+          "last_at": "2026-12-24T05:34:02Z",
+          "last_state": "APPROVED",
+          "effective_state": "APPROVED",
+          "total": 6
+        }
+      }
+    },
+    "comments": {
+      "issue_count": 37,
+      "review_thread_count": 91,
+      "total": 128,
+      "first_at": "2026-01-15T19:27:10Z",
+      "last_at": "2026-12-24T00:25:00Z",
+      "by_author": {
+        "codecov": {
+          "count": 1,
+          "first_at": "2026-01-15T19:27:10Z",
+          "last_at": "2026-01-15T19:27:10Z"
+        },
+        "bendichter": {
+          "count": 8,
+          "first_at": "2026-01-21T15:15:04Z",
+          "last_at": "2026-12-24T00:25:00Z"
+        },
+        "effigies": {
+          "count": 52,
+          "first_at": "2026-01-21T15:26:02Z",
+          "last_at": "2026-12-03T15:41:52Z"
+        },
+        "ree-gupta": {
+          "count": 10,
+          "first_at": "2026-02-03T13:20:54Z",
+          "last_at": "2026-12-08T10:15:18Z"
+        },
+        "robertoostenveld": {
+          "count": 1,
+          "first_at": "2026-02-04T15:14:00Z",
+          "last_at": "2026-02-04T15:14:00Z"
+        },
+        "lzehl": {
+          "count": 2,
+          "first_at": "2026-02-18T15:30:23Z",
+          "last_at": "2026-09-16T08:02:44Z"
+        },
+        "julia-pfarr": {
+          "count": 1,
+          "first_at": "2026-02-18T21:25:42Z",
+          "last_at": "2026-02-18T21:25:42Z"
+        },
+        "yarikoptic": {
+          "count": 1,
+          "first_at": "2026-03-03T14:46:21Z",
+          "last_at": "2026-03-03T14:46:21Z"
+        },
+        "CodyCBakerPhD": {
+          "count": 5,
+          "first_at": "2026-03-06T18:30:13Z",
+          "last_at": "2026-10-01T16:38:57Z"
+        },
+        "xgui3783": {
+          "count": 1,
+          "first_at": "2026-09-16T06:38:25Z",
+          "last_at": "2026-09-16T06:38:25Z"
+        },
+        "dorahermes": {
+          "count": 3,
+          "first_at": "2026-12-07T22:51:35Z",
+          "last_at": "2026-12-07T23:10:41Z"
+        }
+      }
+    },
+    "review_threads": {
+      "total": 48,
+      "unresolved": 0,
+      "unresolved_active": 0,
+      "unresolved_outdated": 0,
+      "unresolved_by_author": {}
+    }
+  }
 }
