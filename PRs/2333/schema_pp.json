@@ -2591,6 +2591,7 @@
           "sdstream",
           "tensor",
           "pft",
+          "prob",
           "ptt",
           "set"
         ],
@@ -3623,6 +3624,7 @@
           "sdstream",
           "tensor",
           "pft",
+          "prob",
           "ptt",
           "set"
         ],
@@ -4017,6 +4019,11 @@
         "description": "A biosample type (`sample_type`): primary cell\n",
         "display_name": "primary cell",
         "value": "primary cell"
+      },
+      "prob": {
+        "description": "Probabilistic tractography: at each step, the direction is sampled from\na fiber orientation distribution.\n",
+        "display_name": "Probabilistic tractography",
+        "value": "prob"
       },
       "ptt": {
         "description": "Parallel Transport Tractography (PTT).\n",
