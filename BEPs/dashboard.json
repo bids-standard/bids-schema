@@ -1,7 +1,7 @@
 {
   "_schema_version": 1,
   "source": "https://github.com/bids-standard/bids-schema",
-  "data_as_of": "2026-12-25T05:32:27Z",
+  "data_as_of": "2026-12-25T18:36:57Z",
   "thresholds_days": {
     "fresh": 30,
     "active": 180
@@ -13,8 +13,8 @@
       "google_doc": "https://docs.google.com/document/d/1YG2g4UkEio4t_STIBOqYOwneLEs1emHIXbGKynx7V0Y/",
       "doc_activity": {
         "last_modified": "2024-04-01T09:14:21.046Z",
-        "edits_since_last_check": 6,
-        "checked_at": "2026-12-24T18:36:12Z",
+        "edits_since_last_check": 5,
+        "checked_at": "2026-12-25T18:36:55Z",
         "error": null
       },
       "pr_number": 518,
@@ -42,7 +42,7 @@
           "count": 12,
           "last_at": "2026-03-19T19:54:26Z"
         },
-        "collected_at": "2026-12-25T05:31:52Z",
+        "collected_at": "2026-12-25T18:35:58Z",
         "stats_complete": true,
         "stats_error": null
       },
@@ -80,7 +80,7 @@
           "count": 14,
           "last_at": "2024-08-01T17:53:33Z"
         },
-        "collected_at": "2026-12-25T05:31:53Z",
+        "collected_at": "2026-12-25T18:35:59Z",
         "stats_complete": true,
         "stats_error": null
       },
@@ -118,7 +118,7 @@
           "count": 11,
           "last_at": "2026-12-22T18:56:19Z"
         },
-        "collected_at": "2026-12-25T05:32:21Z",
+        "collected_at": "2026-12-25T18:36:33Z",
         "stats_complete": true,
         "stats_error": null
       },
@@ -132,8 +132,8 @@
       "google_doc": "https://docs.google.com/document/d/1ugBdUF6dhElXdj3u9vw0iWjE6f_Bibsro3ah7sRV0GA/",
       "doc_activity": {
         "last_modified": "2026-12-02T19:24:07.578Z",
-        "edits_since_last_check": 8,
-        "checked_at": "2026-12-24T18:36:12Z",
+        "edits_since_last_check": 6,
+        "checked_at": "2026-12-25T18:36:56Z",
         "error": null
       },
       "pr_number": 1902,
@@ -161,7 +161,7 @@
           "count": 5,
           "last_at": "2026-12-01T16:24:53Z"
         },
-        "collected_at": "2026-12-25T05:32:02Z",
+        "collected_at": "2026-12-25T18:36:10Z",
         "stats_complete": true,
         "stats_error": null
       },
@@ -175,8 +175,8 @@
       "google_doc": "https://docs.google.com/document/d/1PmcVs7vg7Th-cGC-UrX8rAhKUHIzOI-uIOh69_mvdlw/",
       "doc_activity": {
         "last_modified": "2024-12-02T21:34:46.525Z",
-        "edits_since_last_check": 6,
-        "checked_at": "2026-12-24T18:36:12Z",
+        "edits_since_last_check": 5,
+        "checked_at": "2026-12-25T18:36:56Z",
         "error": null
       },
       "pr_number": 1680,
@@ -204,7 +204,7 @@
           "count": 4,
           "last_at": "2026-11-09T18:42:21Z"
         },
-        "collected_at": "2026-12-25T05:31:59Z",
+        "collected_at": "2026-12-25T18:36:07Z",
         "stats_complete": true,
         "stats_error": null
       },
@@ -219,7 +219,7 @@
       "doc_activity": {
         "last_modified": "2026-06-25T12:40:26.960Z",
         "edits_since_last_check": 8,
-        "checked_at": "2026-12-24T18:36:13Z",
+        "checked_at": "2026-12-25T18:36:56Z",
         "error": null
       },
       "pr_number": 2339,
@@ -247,7 +247,7 @@
           "count": 61,
           "last_at": "2026-02-26T17:46:48Z"
         },
-        "collected_at": "2026-12-25T05:32:27Z",
+        "collected_at": "2026-12-25T18:36:41Z",
         "stats_complete": true,
         "stats_error": null
       },
@@ -262,7 +262,7 @@
       "doc_activity": {
         "last_modified": "2026-11-30T08:51:51.485Z",
         "edits_since_last_check": 6,
-        "checked_at": "2026-12-24T18:36:13Z",
+        "checked_at": "2026-12-25T18:36:56Z",
         "error": null
       },
       "pr_number": 2099,
@@ -290,7 +290,7 @@
           "count": 300,
           "last_at": "2026-09-22T09:28:49Z"
         },
-        "collected_at": "2026-12-25T05:32:11Z",
+        "collected_at": "2026-12-25T18:36:22Z",
         "stats_complete": true,
         "stats_error": null
       },
@@ -304,8 +304,8 @@
       "google_doc": "https://docs.google.com/document/d/1oG-C8T-dWPqfVzL2W8HO3elWK8NIh2cOCPssRGv23n0/",
       "doc_activity": {
         "last_modified": "2026-01-05T05:59:51.427Z",
-        "edits_since_last_check": 6,
-        "checked_at": "2026-12-24T18:36:13Z",
+        "edits_since_last_check": 5,
+        "checked_at": "2026-12-25T18:36:56Z",
         "error": null
       },
       "pr_number": 2307,
@@ -333,7 +333,7 @@
           "count": 49,
           "last_at": "2026-12-24T00:24:19Z"
         },
-        "collected_at": "2026-12-25T05:32:25Z",
+        "collected_at": "2026-12-25T18:36:38Z",
         "stats_complete": true,
         "stats_error": null
       },
@@ -371,7 +371,7 @@
           "count": 17,
           "last_at": "2023-02-13T11:33:07Z"
         },
-        "collected_at": "2026-12-25T05:31:54Z",
+        "collected_at": "2026-12-25T18:36:00Z",
         "stats_complete": true,
         "stats_error": null
       },
@@ -385,8 +385,8 @@
       "google_doc": "https://docs.google.com/document/d/1WTkfES8L0vItZVyyR68fc-9cO03jS-kCnMnw6602pbc/",
       "doc_activity": {
         "last_modified": "2026-05-13T12:31:07.977Z",
-        "edits_since_last_check": 6,
-        "checked_at": "2026-12-24T18:36:13Z",
+        "edits_since_last_check": 5,
+        "checked_at": "2026-12-25T18:36:56Z",
         "error": null
       },
       "pr_number": 2123,
@@ -414,7 +414,7 @@
           "count": 146,
           "last_at": "2026-12-05T15:50:26Z"
         },
-        "collected_at": "2026-12-25T05:32:16Z",
+        "collected_at": "2026-12-25T18:36:28Z",
         "stats_complete": true,
         "stats_error": null
       },
@@ -452,7 +452,7 @@
           "count": 1,
           "last_at": "2026-10-29T02:14:49Z"
         },
-        "collected_at": "2026-12-25T05:32:04Z",
+        "collected_at": "2026-12-25T18:36:12Z",
         "stats_complete": true,
         "stats_error": null
       },
@@ -467,7 +467,7 @@
       "doc_activity": {
         "last_modified": "2026-12-18T16:14:42.568Z",
         "edits_since_last_check": 4,
-        "checked_at": "2026-12-24T18:36:13Z",
+        "checked_at": "2026-12-25T18:36:56Z",
         "error": null
       },
       "pr_number": 2267,
@@ -495,7 +495,7 @@
           "count": 23,
           "last_at": "2026-11-05T14:26:19Z"
         },
-        "collected_at": "2026-12-25T05:32:22Z",
+        "collected_at": "2026-12-25T18:36:35Z",
         "stats_complete": true,
         "stats_error": null
       },
@@ -509,8 +509,8 @@
       "google_doc": "https://docs.google.com/document/d/1ubDQ2RhgjnfGqoeukzEkPV9YEHhfYMERrj7-3b0c2HI/edit",
       "doc_activity": {
         "last_modified": "2026-07-16T18:36:22.001Z",
-        "edits_since_last_check": null,
-        "checked_at": "2026-12-24T18:36:14Z",
+        "edits_since_last_check": 3,
+        "checked_at": "2026-12-25T18:36:57Z",
         "error": null
       },
       "pr_number": 2333,
@@ -538,7 +538,7 @@
           "count": 24,
           "last_at": "2026-12-24T16:34:35Z"
         },
-        "collected_at": "2026-12-25T05:32:26Z",
+        "collected_at": "2026-12-25T18:36:40Z",
         "stats_complete": true,
         "stats_error": null
       },
@@ -576,7 +576,7 @@
           "count": 86,
           "last_at": "2026-11-23T23:25:35Z"
         },
-        "collected_at": "2026-12-25T05:32:20Z",
+        "collected_at": "2026-12-25T18:36:33Z",
         "stats_complete": true,
         "stats_error": null
       },
