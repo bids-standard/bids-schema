@@ -6,5 +6,95 @@
   "last_updated": "2026-12-29T06:46:50Z",
   "has_schema_changes": true,
   "build_status": "success",
-  "authors_count": 3
+  "authors_count": 3,
+  "stats": {
+    "_source_head_sha": "753024c2369d33e37fdf859d8ed56af27ac51586",
+    "_collected_at": "2026-12-29T06:47:08Z",
+    "_complete": true,
+    "_error": null,
+    "pr_state": "OPEN",
+    "pr_created_at": "2024-08-21T18:04:51Z",
+    "pr_updated_at": "2026-12-03T17:23:15Z",
+    "review_decision": "REVIEW_REQUIRED",
+    "commits": {
+      "count": 5,
+      "first_at": "2024-08-21T17:17:58Z",
+      "last_at": "2026-12-01T16:24:53Z"
+    },
+    "contributors": {
+      "count": 2,
+      "authors": 2,
+      "committers": 2,
+      "by_identity": {
+        "rwblair": {
+          "name": "Ross Blair",
+          "login": "rwblair",
+          "email": "rosswilsonblair@gmail.com",
+          "authored": 3,
+          "committed": 2
+        },
+        "effigies": {
+          "name": "Christopher J. Markiewicz",
+          "login": "effigies",
+          "email": "markiewicz@stanford.edu",
+          "authored": 1,
+          "committed": 1
+        }
+      }
+    },
+    "reviews": {
+      "approved": 0,
+      "changes_requested": 0,
+      "commented": 1,
+      "dismissed": 0,
+      "pending": 0,
+      "total": 1,
+      "by_author": {
+        "tsalo": {
+          "approved": 0,
+          "commented": 1,
+          "changes_requested": 0,
+          "dismissed": 0,
+          "pending": 0,
+          "first_at": "2026-12-03T17:23:15Z",
+          "last_at": "2026-12-03T17:23:15Z",
+          "last_state": "COMMENTED",
+          "effective_state": null,
+          "total": 1
+        }
+      }
+    },
+    "comments": {
+      "issue_count": 1,
+      "review_thread_count": 1,
+      "total": 2,
+      "first_at": "2024-08-22T09:40:08Z",
+      "last_at": "2026-12-03T17:23:15Z",
+      "by_author": {
+        "PeerHerholz": {
+          "count": 1,
+          "first_at": "2024-08-22T09:40:08Z",
+          "last_at": "2024-08-22T09:40:08Z"
+        },
+        "tsalo": {
+          "count": 1,
+          "first_at": "2026-12-03T17:23:15Z",
+          "last_at": "2026-12-03T17:23:15Z"
+        }
+      }
+    },
+    "review_threads": {
+      "total": 1,
+      "unresolved": 1,
+      "unresolved_active": 1,
+      "unresolved_outdated": 0,
+      "unresolved_by_author": {
+        "tsalo": {
+          "count": 1,
+          "first_at": "2026-12-03T17:23:15Z",
+          "last_at": "2026-12-03T17:23:15Z"
+        }
+      }
+    }
+  }
 }
