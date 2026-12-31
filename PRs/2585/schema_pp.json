@@ -6614,18 +6614,28 @@
         "unit": "mL"
       },
       "InjectionEnd": {
-        "description": "Time of end of injection with respect to `\"TimeZero\"`, in seconds.\nCorresponds to [DICOM Tag (0018,1073)](https://www.dicomlookup.com/dicomtags/(0018,1073))\n`Radiopharmaceutical Stop Time` converted to seconds relative to TimeZero.\n",
+        "description": "Time of end of injection with respect to `\"TimeZero\"`, in seconds.\nCorresponds to [DICOM Tag (0018,1079)](https://www.dicomlookup.com/dicomtags/(0018,1079))\n`Radiopharmaceutical Stop DateTime`\n(or, if absent, the deprecated [DICOM Tag (0018,1073)](https://www.dicomlookup.com/dicomtags/(0018,1073))\n`Radiopharmaceutical Stop Time`) converted to seconds relative to `\"TimeZero\"`.\n",
         "display_name": "Injection End",
         "name": "InjectionEnd",
         "type": "number",
         "unit": "s"
       },
       "InjectionStart": {
-        "description": "Time of start of injection with respect to `\"TimeZero\"`, in seconds.\nThis corresponds to [DICOM Tag (0018,1072)](https://www.dicomlookup.com/dicomtags/(0018,1072))\n`Radiopharmaceutical Start Time`\n(or [DICOM Tag (0018,1078)](https://www.dicomlookup.com/dicomtags/(0018,1078))\n`Radiopharmaceutical Start DateTime`) converted to seconds relative to `\"TimeZero\"`.\nThe value is negative when the injection precedes `\"TimeZero\"`,\nfor example when `\"TimeZero\"` is the scan start of a static acquisition.\nA value of 0 asserts that the injection started at `\"TimeZero\"`;\nit SHOULD NOT be used as a placeholder when the injection time is unknown.\n",
+        "anyOf": [
+          {
+            "type": "number",
+            "unit": "s"
+          },
+          {
+            "enum": [
+              "n/a"
+            ],
+            "type": "string"
+          }
+        ],
+        "description": "Time of start of injection with respect to `\"TimeZero\"`, in seconds.\nThis corresponds to [DICOM Tag (0018,1078)](https://www.dicomlookup.com/dicomtags/(0018,1078))\n`Radiopharmaceutical Start DateTime`\n(or, if absent, the deprecated [DICOM Tag (0018,1072)](https://www.dicomlookup.com/dicomtags/(0018,1072))\n`Radiopharmaceutical Start Time`) converted to seconds relative to `\"TimeZero\"`.\nIn practice, these tags may hold the time at which the dose was measured\nrather than the time of injection,\nso the value should be checked against the injection record when one is available.\nThe value is negative when the injection precedes `\"TimeZero\"`,\nfor example when `\"TimeZero\"` is the scan start of a static acquisition.\nA value of 0 asserts that the injection started at `\"TimeZero\"`;\nit SHOULD NOT be used as a placeholder.\nIf the injection time is unknown, the value can be set to `\"n/a\"`.\n",
         "display_name": "Injection Start",
-        "name": "InjectionStart",
-        "type": "number",
-        "unit": "s"
+        "name": "InjectionStart"
       },
       "InstitutionAddress": {
         "description": "The address of the institution in charge of the equipment that produced the\nmeasurements.\n",
